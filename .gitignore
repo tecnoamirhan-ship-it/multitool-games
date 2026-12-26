@@ -1,0 +1,8 @@
+.multitool/
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+.DS_Store
+.idea/
+.vscode/
